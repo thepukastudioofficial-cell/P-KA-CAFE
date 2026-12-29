@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f1e5"><meta name="description" content="PUKA CAFE — a little backyard coffee window for coffee and stories. A cup & a chapter."><title>PUKA CAFE — A Cup & A Chapter</title><link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+<a class="brand" href="#home" aria-label="PUKA Café home"><img src="assets/logo.png" alt="PUKA Café"></a>
+<nav aria-label="Café sections"><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#books">Bookshelf</a><button data-dialog="visit">Visit</button></nav>
+<button class="bag" id="openCart" aria-label="Open order bag"><svg viewBox="0 0 24 24"><path d="M5 7h14l1 14H4L5 7ZM9 9V6a3 3 0 0 1 6 0v3"/></svg><span>Your bag</span><b id="cartCount">0</b></button>
+</header>
+<main>
+<div class="scene">
+<div class="sky" aria-hidden="true">
+<img src="assets/cloud.webp" class="cloud one" alt=""><img src="assets/cloud.webp" class="cloud two" alt="">
+</div>
+<div class="world" aria-hidden="true">
+<video muted autoplay playsinline loop preload="auto" id="garden" poster="assets/courtyard.webp" src="assets/courtyard.mp4"></video>
+<div class="butterfly"><i></i><i></i></div>
+</div>
+<div class="branches" aria-hidden="true"><img src="assets/branch.webp" alt=""><img src="assets/branch.webp" alt=""></div>
+<section class="intro" id="home">
+<h1>A cup <em>&amp; a chapter.</em></h1>
+<p>Coffee, stories, and a little room to breathe.</p>
+<a href="#courtyard" class="enter">Explore the café <span>↓</span></a>
+</section>
+<div class="overview-title" aria-hidden="true"><h2>The <em>courtyard.</em></h2><p>Choose a spot or keep scrolling.</p></div>
+<div class="pins" id="courtyard" inert>
+<a href="#menu" class="window">Menu <b>↗</b></a>
+<a href="#story" class="table">Our story <b>↗</b></a>
+<a href="#books" class="shelf">Bookshelf <b>↗</b></a>
+</div>
+<section class="sheet" id="menu" inert aria-label="Coffee menu">
+<p class="eyeline">01 &nbsp; / &nbsp; The coffee window</p>
+<h2>Pick <em>a cup.</em></h2>
+<div class="tabs" id="menuTabs" role="tablist" aria-label="Drink categories"></div>
+<span id="categoryTitle" hidden></span>
+<div id="menuItems"></div>
+<button class="action" id="menuCart">View your bag <span>↗</span></button>
+</section>
+<section class="sheet" id="story" tabindex="0" inert aria-label="Our story">
+<p class="eyeline">02 &nbsp; / &nbsp; The garden table</p>
+<h2>Funny how we miss <br><em>the things that annoyed us.</em></h2>
+<p>She used to sigh whenever someone called her name just as she’d made herself comfortable.</p>
+<p>Years later, sipping coffee in the garden, she found herself staring at the kitchen window, wishing someone would call her name and ask her to make a cup of coffee.</p>
+<p><em>Or anything, really.</em></p>
+<button class="action" data-dialog="journal">Open the red journal <span>↗</span></button>
+
+</section>
+<section class="sheet" id="books" inert aria-label="Bookshelf">
+<p class="eyeline">03 &nbsp; / &nbsp; The bookshelf</p>
+<h2>One more <em>page.</em></h2>
+<p>Save a reading idea for your next coffee break.</p>
+<div id="bookList"></div>
+<div class="reading-status"><span id="savedCount"></span><button id="readingToggle" aria-pressed="false">View saved ↗</button></div>
+<a class="action" href="#home">Back to the sky <span>↑</span></a>
+</section>
+<div class="controls">
+<button class="motion" aria-label="Pause live effects"><i></i> <span>Live</span></button>
+<div class="route" role="group" aria-label="Jump to a café view">
+<button aria-label="Sky"></button><button aria-label="Courtyard"></button><button aria-label="Coffee window"></button><button aria-label="Garden table"></button><button aria-label="Bookshelf"></button>
+</div>
+<button class="play"><b>▶</b> <span>Play tour</span></button>
+</div><div class="progress"></div>
+</div>
+</main>
+<dialog id="journal" aria-label="Journal"><button class="close" aria-label="Close journal">×</button><p class="eyeline">The red journal &nbsp; / &nbsp; PÜKA</p>
+<article><h2>Funny how we miss <br><em>the things that annoyed us.</em></h2>
+<p>Being asked to run a little errand. Hearing the same stories over and over. Having your name called from another room the very moment you've made yourself comfortable.</p>
+<p>The girl behind PÜKA once had a rather ambitious list of things to accomplish. Naturally, these little interruptions were seldom welcome.</p>
+<p>Years later, sipping coffee in the garden behind her house, she found herself staring at the kitchen window, quietly wishing someone would call her name and ask her to make a cup of coffee.</p>
+<p>Or anything, really.</p>
+<p>She sat there a little longer than usual.</p>
+<p>It occurred to her how many people must be going about their lives, terribly occupied with becoming someone, occasionally wishing they could come home to something that no longer exists.</p>
+<p>So she began inviting people over for coffee.</p>
+<p>Some stayed longer than expected. Others returned with friends. Someone asked to borrow a book. Someone else asked whether it was alright to come by simply to sit in the garden.</p>
+<p>Gradually, a wooden counter found its place beneath the kitchen window. A bookshelf appeared beside it, filled with stories she had written over the years.</p>
+<p>And the garden began to sound familiar again.</p>
+<p>When it came time to give the place a name, she wrote four letters in her little red journal.</p>
+<strong>PUKA.</strong>
+<p>She studied them for a moment, then placed two little dots above the U.</p>
+<p>One for the person sitting at the table.</p>
+<p>The other for whoever they wished were sitting across from them.</p>
+<strong>PÜKA.</strong>
+<p class="lastline"><em>There are, after all, very few cups of coffee we truly drink alone.</em></p>
+</article>
+<p class="eyeline">More from the journal</p><div>
+<details><summary><span class="chapter">CHAPTER 01</span><span>A little errand.</span><i>+</i></summary><p>There was a time when a trip to the corner store took half an hour. The walk took three minutes. The rest depended on whom you met along the way.</p></details>
+<details><summary><span class="chapter">CHAPTER 02</span><span>A little window.</span><i>+</i></summary><p>Our coffee window is imagined as a meeting place, not just a counter. A place to pause for a moment, pick your drink, and enjoy the day at your own pace.</p></details>
+<details><summary><span class="chapter">CHAPTER 03</span><span>Coffee &amp; stories.</span><i>+</i></summary><p>We love the idea that a cup can be the beginning of something: a new page, a chat with a friend, or a quiet chapter of your own.</p></details></div></dialog>
+<dialog id="visit" aria-label="Visit PUKA"><button class="close" aria-label="Close visit details">×</button>
+  <div class="visit-intro">
+    <p class="eyebrow">VISIT &amp; CONTACT</p>
+    <h2 id="visit-heading">See you at<br><em>the window.</em></h2>
+    <p>A cup, a chapter, and a place to pause.</p>
+  </div>
+  <dl class="visit-details">
+    <div><dt>Where</dt><dd>Location to be announced.</dd></div>
+    <div><dt>When</dt><dd>Hours to be announced.</dd></div>
+    <div><dt>Say hello</dt><dd>Contact details coming soon.</dd></div>
+  </dl>
+</dialog>
+<dialog id="cartDialog"><div class="cart-head"><div><p class="eyebrow">YOUR LITTLE ORDER</p><h2>Your bag.</h2></div><button class="close" id="closeCart" aria-label="Close bag">×</button></div><div id="cartItems"></div><div id="cartSummary"><div class="total"><span>Subtotal</span><strong id="cartTotal">₱0</strong></div><p class="fineprint">This is an order draft. It does not send an order or take payment.</p><button id="copyOrder" class="primary">Copy order draft <span>↗</span></button></div></dialog><div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script></body></html>
